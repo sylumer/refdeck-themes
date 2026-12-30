@@ -1,0 +1,18 @@
+id: com.thoughtasylum.recipe
+name: recipe
+displayName: Recipe Box
+
+version: "1.0"
+author: Stephen Millard
+description: "A warm, recipe-card inspired palette with a burnt-orange accent."
+authorWebsite:
+
+base: recipe
+
+variables:
+  accent: "light-dark(#a8461e, #e08a5a)"
+  text-color: "#4a3524"
+  heading-color: "light-dark(#a8461e, #e08a5a)"
+  emphasis-color: "light-dark(#a8461e, #e08a5a)"
+  strong-color: "#4a3524"
+  link-color: "light-dark(#a8461e, #e08a5a)"

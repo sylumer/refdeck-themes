@@ -1,0 +1,211 @@
+/* RefDeck custom stylesheet: "stickies"
+   A board of sticky notes - each H1/H2 heading and the content beneath
+   it (wrapped by RefDeck into a <section class="note">) becomes its own
+   tilted, coloured note. Pairs with the "stickies" theme. */
+
+:root {
+    color-scheme: light dark;
+}
+
+html {
+    background: #b89b74;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 28px;
+    background-color: #b89b74;
+    background-image:
+        var(--background-image-url, none),
+        radial-gradient(circle at 20% 30%, rgba(0, 0, 0, 0.06) 0, transparent 3%),
+        radial-gradient(circle at 70% 65%, rgba(0, 0, 0, 0.06) 0, transparent 3%),
+        radial-gradient(circle at 45% 85%, rgba(0, 0, 0, 0.05) 0, transparent 3%),
+        radial-gradient(circle at 85% 15%, rgba(0, 0, 0, 0.05) 0, transparent 3%);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 22px;
+    color: var(--text-color, #3a331a);
+    font-family: var(--font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif);
+    font-size: 15px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+/* Content before the first heading (rare) sits directly on the board. */
+body > :not(section.note) {
+    flex-basis: 100%;
+    color: #fff6e0;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.note {
+    position: relative;
+    box-sizing: border-box;
+    flex: 1 1 260px;
+    max-width: 320px;
+    padding: 20px 22px 24px;
+    background: #fff59d;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25), 0 2px 4px rgba(0, 0, 0, 0.18);
+    border-radius: 2px;
+}
+
+.note:nth-of-type(5n+1) { background: #fff59d; }
+.note:nth-of-type(5n+2) { background: #ffb3c6; }
+.note:nth-of-type(5n+3) { background: #a7d8f0; }
+.note:nth-of-type(5n+4) { background: #c8f0b8; }
+.note:nth-of-type(5n+5) { background: #ffd6a5; }
+
+.note:nth-of-type(4n+1) { transform: rotate(-1.4deg); }
+.note:nth-of-type(4n+2) { transform: rotate(1.1deg); }
+.note:nth-of-type(4n+3) { transform: rotate(-0.6deg); }
+.note:nth-of-type(4n+4) { transform: rotate(1.6deg); }
+
+.note > :first-child {
+    margin-top: 0;
+}
+
+.note > :last-child {
+    margin-bottom: 0;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #8a4b00));
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+    color: var(--heading-color, #3a331a);
+    font-family: var(--heading-font-family, "Marker Felt", "Bradley Hand", "Comic Sans MS", cursive);
+}
+
+.note > h1:first-child,
+.note > h2:first-child {
+    margin-top: 0;
+    font-size: 1.3em;
+    padding-bottom: 8px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.15);
+}
+
+h3 { font-size: 1.1em; }
+h4 { font-size: 1em; }
+h5 { font-size: 0.95em; }
+h6 { font-size: 0.9em; }
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 1.5em;
+}
+
+blockquote {
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    color: var(--blockquote-text-color, #3a331a);
+    background: rgba(255, 255, 255, 0.45);
+    border-left: none;
+    border-radius: 2px;
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.82em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #3a331a));
+    background: rgba(255, 255, 255, 0.55);
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+}
+
+pre {
+    padding: 12px 14px;
+    overflow: auto;
+    color: var(--code-color, #3a331a);
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px dashed rgba(0, 0, 0, 0.25);
+    border-radius: 2px;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 5px 10px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+th {
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+hr {
+    height: 1px;
+    padding: 0;
+    margin: 16px 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    html, body {
+        background-color: #241f16;
+    }
+
+    body > :not(section.note) {
+        color: #f0e6cf;
+    }
+
+    .note {
+        color: #2c2712;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.5), 0 2px 5px rgba(0, 0, 0, 0.4);
+    }
+}

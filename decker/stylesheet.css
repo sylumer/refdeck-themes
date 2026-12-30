@@ -1,0 +1,196 @@
+/* Pairs with the "Decker" theme (theme.yaml): a paper page background with
+   card surfaces lifted off it by a shadow. */
+
+/* RefDeck custom stylesheet: "decker" */
+
+:root {
+    color-scheme: light dark;
+}
+
+html {
+    background: light-dark(#faf7f0, #15171c);
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 16px 20px;
+    background: light-dark(#faf7f0, #15171c);
+    color: var(--text-color, #1f2328);
+    font-family: var(--font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif);
+    font-size: 15px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 600;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #3f66ad));
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    line-height: 1.25;
+    color: var(--heading-color, var(--accent, #3f66ad));
+}
+
+h1 {
+    font-size: 2em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid var(--blockquote-accent, light-dark(#ddd5c2, #333947));
+    color: var(--heading1-color, var(--heading-color, var(--accent, #3f66ad)));
+}
+
+h2 {
+    font-size: 1.5em;
+    color: var(--heading2-color, var(--heading-color, var(--accent, #3f66ad)));
+}
+
+h3 {
+    font-size: 1.25em;
+    color: var(--heading3-color, var(--heading-color, var(--accent, #3f66ad)));
+}
+
+h4 {
+    font-size: 1em;
+    color: var(--heading4-color, var(--heading-color, var(--accent, #3f66ad)));
+}
+
+h5 {
+    font-size: 0.875em;
+    color: var(--heading5-color, var(--heading-color, var(--accent, #3f66ad)));
+}
+
+h6 {
+    font-size: 0.85em;
+    color: var(--heading6-color, var(--heading-color, var(--accent, #3f66ad)));
+}
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+ul, ol {
+    padding-left: 2em;
+}
+
+li + li {
+    margin-top: 0.25em;
+}
+
+blockquote {
+    padding: 0.8em 1em;
+    color: var(--blockquote-text-color, inherit);
+    background: var(--blockquote-background, transparent);
+    border-left: 0.2em solid var(--blockquote-accent, var(--accent, #3f66ad));
+    border-radius: var(--blockquote-radius, var(--radius, 6px));
+    box-shadow: 0 1px 3px light-dark(rgba(29, 47, 89, 0.16), rgba(0, 0, 0, 0.45));
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.85em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, inherit));
+    background: var(--inline-code-background, var(--code-background, light-dark(#efe9da, #262b36)));
+    padding: 0.2em 0.4em;
+    border-radius: var(--code-radius, var(--radius, 6px));
+}
+
+pre {
+    padding: 16px;
+    overflow: auto;
+    color: var(--code-color, inherit);
+    background: var(--code-background, light-dark(#efe9da, #262b36));
+    border-radius: var(--code-radius, var(--radius, 6px));
+    box-shadow: 0 1px 3px light-dark(rgba(29, 47, 89, 0.16), rgba(0, 0, 0, 0.45));
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 6px 13px;
+    border: 1px solid var(--blockquote-accent, light-dark(#ddd5c2, #333947));
+}
+
+th {
+    font-weight: 600;
+}
+
+tr:nth-child(2n) {
+    background: var(--code-background, light-dark(#efe9da, #262b36));
+}
+
+hr {
+    height: 1px;
+    padding: 0;
+    margin: 24px 0;
+    background-color: var(--blockquote-accent, light-dark(#ddd5c2, #333947));
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+mark {
+    color: var(--mark-color, #1f2328);
+    background: var(--mark-background, #fdf277);
+    padding: 0.05em 0.2em;
+    border-radius: var(--mark-radius, var(--radius, 3px));
+}
+
+.footnotes {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--blockquote-accent, light-dark(#ddd5c2, #333947));
+    font-size: 0.85em;
+    color: var(--blockquote-text-color, inherit);
+}
+
+.footnotes ol {
+    padding-left: 1.5em;
+}
+
+.footnote-ref, .footnote-backref {
+    color: var(--link-color, var(--accent, #3f66ad));
+}

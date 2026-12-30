@@ -1,0 +1,21 @@
+id: com.thoughtasylum.chalkboard
+name: chalkboard
+displayName: Chalkboard Memo
+version: "1.0"
+author: Stephen Millard
+description: "A dark chalkboard look with chalky cream text and soft green highlights, like handwritten classroom notes."
+authorWebsite:
+
+base: chalkboard
+
+variables:
+  accent: "#f4e9c1"
+  text-color: "#eae7dc"
+  heading-color: "#f4e9c1"
+  emphasis-color: "#a9d6a0"
+  strong-color: "#f4e9c1"
+  link-color: "#a9d6a0"
+  code-color: "#eae7dc"
+  code-background: "rgba(0, 0, 0, 0.25)"
+  blockquote-accent: "#a9d6a0"
+  blockquote-text-color: "#cfd8cc"

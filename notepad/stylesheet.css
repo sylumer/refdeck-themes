@@ -1,0 +1,214 @@
+/* RefDeck custom stylesheet: "notepad"
+   Ruled paper look - cream page, blue feint lines, red margin rule,
+   handwriting-style headings. Pairs with the "notepad" theme. */
+
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    margin: 0;
+    padding: 12px 24px 24px 64px;
+    background-color: var(--page-background, #fbf6ea);
+    background-image:
+        linear-gradient(var(--margin-color, rgba(196, 74, 74, 0.55)) 1px, transparent 1px),
+        repeating-linear-gradient(
+            to bottom,
+            transparent,
+            transparent 27px,
+            var(--rule-color, rgba(88, 128, 176, 0.4)) 27px,
+            var(--rule-color, rgba(88, 128, 176, 0.4)) 28px
+        );
+    background-position: 46px 0, 0 12px;
+    background-size: 1px 100%, 100% 28px;
+    background-repeat: no-repeat, repeat-y;
+    color: var(--text-color, #1e3a5f);
+    font-family: var(--font-family, "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive);
+    font-size: 16px;
+    line-height: 28px;
+    word-wrap: break-word;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #7a1f1f));
+    text-decoration: underline;
+    text-decoration-style: wavy;
+}
+
+a:hover {
+    text-decoration-style: solid;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 28px;
+    margin-bottom: 0;
+    line-height: 28px;
+    color: var(--heading-color, var(--accent, #1e3a5f));
+}
+
+h1 { font-size: 1.7em; color: var(--heading1-color, var(--heading-color, var(--accent, #1e3a5f))); }
+h2 { font-size: 1.4em; color: var(--heading2-color, var(--heading-color, var(--accent, #1e3a5f))); }
+h3 { font-size: 1.2em; color: var(--heading3-color, var(--heading-color, var(--accent, #1e3a5f))); }
+h4 { font-size: 1em; color: var(--heading4-color, var(--heading-color, var(--accent, #1e3a5f))); }
+h5 { font-size: 0.95em; color: var(--heading5-color, var(--heading-color, var(--accent, #1e3a5f))); }
+h6 { font-size: 0.9em; color: var(--heading6-color, var(--heading-color, var(--accent, #1e3a5f))); }
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+ul, ol {
+    padding-left: 2em;
+}
+
+blockquote {
+    margin: 28px 4px 28px 12px;
+    padding: 6px 1em;
+    color: var(--blockquote-text-color, #4a4a4a);
+    background: var(--blockquote-background, rgba(255, 255, 255, 0.4));
+    border-left: 2px dashed var(--blockquote-accent, var(--accent, #7a1f1f));
+    border-radius: var(--blockquote-radius, var(--radius, 2px));
+    font-style: italic;
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.85em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #1e3a5f));
+    background: var(--inline-code-background, var(--code-background, rgba(88, 128, 176, 0.15)));
+    padding: 0.2em 0.4em;
+    border-radius: var(--code-radius, var(--radius, 3px));
+}
+
+pre {
+    margin: 28px 0;
+    padding: 14px 16px;
+    overflow: auto;
+    color: var(--code-color, #1e3a5f);
+    background: var(--code-background, rgba(255, 255, 255, 0.55));
+    border: 1px solid rgba(88, 128, 176, 0.3);
+    border-radius: var(--code-radius, var(--radius, 3px));
+    line-height: 1.4;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+    margin: 28px 0;
+}
+
+th, td {
+    padding: 6px 12px;
+    border: 1px solid rgba(88, 128, 176, 0.35);
+}
+
+th {
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+hr {
+    height: 0;
+    padding: 0;
+    margin: 28px 0;
+    border: 0;
+    border-top: 2px dashed var(--blockquote-accent, rgba(122, 31, 31, 0.5));
+}
+
+img {
+    max-width: 100%;
+    border-radius: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #423a2c;
+        background-image:
+            linear-gradient(rgba(235, 157, 132, 0.6) 1px, transparent 1px),
+            repeating-linear-gradient(
+                to bottom,
+                transparent,
+                transparent 27px,
+                rgba(240, 200, 120, 0.3) 27px,
+                rgba(240, 200, 120, 0.3) 28px
+            );
+        color: #f5ecd2;
+    }
+
+    a {
+        color: #eb9d84;
+    }
+
+    em {
+        color: #eb9d84;
+    }
+
+    strong {
+        color: #f5ecd2;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: #f0c878;
+    }
+
+    blockquote {
+        color: #e6dabd;
+        background: rgba(255, 255, 255, 0.1);
+        border-left-color: #eb9d84;
+    }
+
+    code {
+        color: #f5ecd2;
+        background: rgba(255, 255, 255, 0.14);
+    }
+
+    pre {
+        color: #f5ecd2;
+        background: rgba(0, 0, 0, 0.22);
+        border-color: rgba(240, 200, 120, 0.4);
+    }
+
+    th, td {
+        border-color: rgba(240, 200, 120, 0.4);
+    }
+
+    th {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    hr {
+        border-top-color: rgba(235, 157, 132, 0.6);
+    }
+}

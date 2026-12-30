@@ -1,0 +1,244 @@
+/* RefDeck custom stylesheet: "corkboard"
+   A corkboard of pinned ruled index cards - each H1/H2 heading and the
+   content beneath it (wrapped by RefDeck into a <section class="note">)
+   becomes its own ruled 3x5 card, pinned to a grainy cork background.
+   Pairs with the "corkboard" theme. */
+
+:root {
+    color-scheme: light dark;
+}
+
+html {
+    background: #c9a876;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 30px;
+    background-color: #c9a876;
+    background-image:
+        var(--background-image-url, none),
+        radial-gradient(circle at 1px 1px, rgba(90, 58, 20, 0.22) 1px, transparent 1.6px),
+        radial-gradient(ellipse at 15% 20%, rgba(120, 80, 30, 0.12) 0%, transparent 40%),
+        radial-gradient(ellipse at 80% 70%, rgba(120, 80, 30, 0.1) 0%, transparent 40%);
+    background-size: auto, 7px 7px, auto, auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+    color: var(--text-color, #1f2e44);
+    font-family: var(--font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif);
+    font-size: 15px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+/* Content before the first heading (rare) sits directly on the board. */
+body > :not(section.note) {
+    flex-basis: 100%;
+    color: #fff8e8;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.note {
+    position: relative;
+    box-sizing: border-box;
+    flex: 1 1 260px;
+    max-width: 300px;
+    padding: 30px 20px 18px;
+    background: #fdf8ea;
+    background-image:
+        repeating-linear-gradient(
+            to bottom,
+            transparent,
+            transparent 23px,
+            rgba(70, 120, 190, 0.3) 23px,
+            rgba(70, 120, 190, 0.3) 24px
+        );
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
+    border-radius: 1px;
+    transform: rotate(-0.4deg);
+}
+
+.note:nth-of-type(3n+2) {
+    background-color: #fbf3de;
+    transform: rotate(0.5deg);
+}
+
+.note:nth-of-type(3n+3) {
+    transform: rotate(-0.9deg);
+}
+
+/* Push pin - a small radial-gradient sphere with a drop shadow, centred
+   on the card's top edge. */
+.note::before {
+    content: "";
+    position: absolute;
+    top: -9px;
+    left: 50%;
+    width: 14px;
+    height: 14px;
+    margin-left: -7px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff 0%, #c9c9c9 35%, #6b6b6b 100%);
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.45);
+    z-index: 2;
+}
+
+.note:nth-of-type(3n+2)::before {
+    background: radial-gradient(circle at 35% 30%, #fff 0%, #e6444e 35%, #8a1a24 100%);
+}
+
+.note:nth-of-type(3n+3)::before {
+    background: radial-gradient(circle at 35% 30%, #fff 0%, #4488e6 35%, #14458a 100%);
+}
+
+.note > :first-child {
+    margin-top: 0;
+}
+
+.note > :last-child {
+    margin-bottom: 0;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #b02e2e));
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+    color: var(--heading-color, #b02e2e);
+}
+
+.note > h1:first-child,
+.note > h2:first-child {
+    margin-top: 0;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    font-size: 1.15em;
+    letter-spacing: 0.01em;
+    border-bottom: 2px solid rgba(176, 46, 46, 0.55);
+}
+
+h3 { font-size: 1.05em; }
+h4 { font-size: 1em; }
+h5 { font-size: 0.95em; }
+h6 { font-size: 0.9em; }
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 1.5em;
+}
+
+blockquote {
+    margin: 0 0 12px;
+    padding: 4px 0 4px 12px;
+    color: var(--blockquote-text-color, #4a4a4a);
+    background: transparent;
+    border-left: 2px solid rgba(176, 46, 46, 0.4);
+    font-style: italic;
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.82em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #1f2e44));
+    background: rgba(70, 120, 190, 0.12);
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+}
+
+pre {
+    padding: 10px 12px;
+    overflow: auto;
+    color: var(--code-color, #1f2e44);
+    background: rgba(70, 120, 190, 0.08);
+    border: 1px solid rgba(70, 120, 190, 0.3);
+    border-radius: 2px;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 4px 8px;
+    border: 1px solid rgba(70, 120, 190, 0.35);
+}
+
+th {
+    font-weight: 700;
+    background: rgba(70, 120, 190, 0.1);
+}
+
+hr {
+    height: 2px;
+    padding: 0;
+    margin: 16px 0;
+    background-color: rgba(176, 46, 46, 0.4);
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 1px;
+}
+
+@media (prefers-color-scheme: dark) {
+    html, body {
+        background-color: #2b2013;
+    }
+
+    body > :not(section.note) {
+        color: #f0e2c4;
+    }
+
+    .note {
+        color: #2c2712;
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.55), 0 2px 5px rgba(0, 0, 0, 0.4);
+    }
+}

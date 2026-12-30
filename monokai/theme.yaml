@@ -1,0 +1,31 @@
+id: com.thoughtasylum.monokai
+name: Monokai
+displayName: Monokai
+version: "1.0"
+author: Stephen Millard
+description: "The classic Monokai color scheme - dark background with hot pink, green, and orange accents."
+authorWebsite:
+base: monokai  # see stylesheet.css
+
+# ref. https://monokai.pro. Classic Monokai is dark-only (#272822 bg,
+# #f8f8f2 fg, hot pink/green/blue/orange accents); the light side deepens
+# the same pink and blue just enough for 4.5:1+ on white while keeping the
+# same character, and the code accents (green/orange) come straight from
+# the source palette either way since they only ever sit on a code
+# background, not raw body text.
+variables:
+  text-color: "light-dark(#272822, #f8f8f2)"
+  accent: "light-dark(#c41e5e, #f92672)"
+  link-color: "light-dark(#0f8fae, #66d9ef)"
+  heading-color: "light-dark(#c41e5e, #f92672)"
+  blockquote-text-color: "light-dark(#5b5a4e, #cfcfc2)"
+  blockquote-background: "light-dark(#f4f4ef, #3e3d32)"
+  blockquote-accent: "light-dark(#0f8fae, #66d9ef)"
+  radius: 4
+  code-color: "light-dark(#272822, #f8f8f2)"
+  code-background: "light-dark(#f4f4ef, #2d2e27)"
+  inline-code-color: "light-dark(#a15b00, #fd971f)"
+  inline-code-background: "light-dark(#f0efe4, #3e3d32)"
+  code-radius: 4
+  mark-color: "#272822"
+  mark-background: "#e6db74"

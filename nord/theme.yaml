@@ -1,0 +1,30 @@
+id: com.thoughtasylum.nord
+name: Nord
+displayName: Nord
+version: "1.0"
+author: Stephen Millard
+description: "The Nord color palette - frosty blue accents over Polar Night/Snow Storm neutrals."
+authorWebsite:
+base: nord  # see stylesheet.css
+
+# ref. https://www.nordtheme.com. Nord already ships both a dark "Polar
+# Night" family (nord0-3) and a light "Snow Storm" family (nord4-6), so the
+# light/dark split here is a natural fit rather than an invention - frost
+# blue (nord8-10) as the accent, aurora yellow (nord13) for mark, deepened
+# just enough on the light side to keep body-text contrast above 4.5:1.
+variables:
+  text-color: "light-dark(#2e3440, #eceff4)"
+  accent: "light-dark(#4c6f94, #88c0d0)"
+  link-color: "light-dark(#4c6f94, #88c0d0)"
+  heading-color: "light-dark(#4c6f94, #88c0d0)"
+  blockquote-text-color: "light-dark(#4c566a, #d8dee9)"
+  blockquote-background: "light-dark(#eceff4, #3b4252)"
+  blockquote-accent: "light-dark(#5e81ac, #81a1c1)"
+  radius: 6
+  code-color: "light-dark(#3b4252, #eceff4)"
+  code-background: "light-dark(#e5e9f0, #3b4252)"
+  inline-code-color: "light-dark(#3b4252, #eceff4)"
+  inline-code-background: "light-dark(#e5e9f0, #434c5e)"
+  code-radius: 4
+  mark-color: "#2e3440"
+  mark-background: "#ebcb8b"

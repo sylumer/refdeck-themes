@@ -1,0 +1,32 @@
+id: com.thoughtasylum.minimal
+name: Minimal
+displayName: Minimal
+version: "1.0"
+author: Stephen Millard
+description: "A near-grayscale, print-friendly theme with a serif body face and flat corners."
+authorWebsite:
+base: minimal  # see stylesheet.css
+
+# A print-friendly, near-grayscale theme: no saturated color anywhere (so it
+# still reads correctly if printed or exported to grayscale), a serif body
+# face for a document feel, and flat corners. Uses light-dark() so the same
+# restrained palette holds up in both appearances rather than relying on the
+# base stylesheet's generic dark fallback.
+variables:
+  font-family: 'Georgia, "Times New Roman", Times, serif'
+  text-color: "light-dark(#111111, #eaeaea)"
+  accent: "light-dark(#333333, #cccccc)"
+  link-color: "light-dark(#333333, #cccccc)"
+  heading-color: "light-dark(#111111, #f2f2f2)"
+  blockquote-text-color: "light-dark(#444444, #cccccc)"
+  blockquote-background: "transparent"
+  blockquote-accent: "light-dark(#999999, #777777)"
+  radius: 0
+  code-color: "light-dark(#222222, #dddddd)"
+  code-background: "light-dark(#f7f7f7, #1c1c1c)"
+  inline-code-color: "light-dark(#222222, #dddddd)"
+  inline-code-background: "light-dark(#eeeeee, #262626)"
+  code-radius: 0
+  mark-color: "light-dark(#000000, #ffffff)"
+  mark-background: "light-dark(#e0e0e0, #3a3a3a)"
+  mark-radius: 0

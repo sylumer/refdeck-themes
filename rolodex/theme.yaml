@@ -1,0 +1,18 @@
+id: com.thoughtasylum.rolodex
+name: rolodex
+displayName: Rolodex
+
+version: "1.0"
+author: Stephen Millard
+description: "A muted, brass-toned palette evoking an old-fashioned rolodex card."
+authorWebsite:
+
+base: rolodex
+
+variables:
+  accent: "#6b5a3f"
+  text-color: "#232730"
+  heading-color: "#6b5a3f"
+  emphasis-color: "#6b5a3f"
+  strong-color: "#232730"
+  link-color: "#6b5a3f"

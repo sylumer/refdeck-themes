@@ -1,0 +1,255 @@
+/* RefDeck custom stylesheet: "recipe"
+   A recipe box - each H1/H2 heading and the content beneath it (wrapped
+   by RefDeck into a <section class="note">) becomes its own recipe
+   card, with a dashed "cut here" border and checkbox-style ingredient
+   lists. Pairs with the "recipe" theme. */
+
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 28px;
+    background: var(--background-image-url, none), #efe6d8;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+    color: var(--text-color, #4a3524);
+    font-family: var(--font-family, Georgia, "Iowan Old Style", "Times New Roman", serif);
+    font-size: 15px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+body > :not(section.note) {
+    flex-basis: 100%;
+    color: #4a3524;
+}
+
+.note {
+    position: relative;
+    box-sizing: border-box;
+    flex: 1 1 280px;
+    max-width: 320px;
+    padding: 22px 24px;
+    background: #fffdf6;
+    border: 2px dashed rgba(74, 53, 36, 0.35);
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.note > :first-child {
+    margin-top: 0;
+}
+
+.note > :last-child {
+    margin-bottom: 0;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #a8461e));
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    font-style: italic;
+    margin-top: 16px;
+    margin-bottom: 12px;
+    line-height: 1.25;
+    color: var(--heading-color, var(--accent, #a8461e));
+    text-align: center;
+}
+
+.note > h1:first-child,
+.note > h2:first-child {
+    margin-top: 0;
+    padding-bottom: 10px;
+    font-size: 1.3em;
+    border-bottom: 1px solid rgba(74, 53, 36, 0.25);
+}
+
+h3 { font-size: 1.1em; text-align: left; }
+h4 { font-size: 1em; text-align: left; }
+h5 { font-size: 0.95em; text-align: left; }
+h6 { font-size: 0.9em; text-align: left; }
+
+p, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+ol {
+    padding-left: 1.4em;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Ingredient-style checklist. */
+ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+ul li {
+    position: relative;
+    padding-left: 1.6em;
+    margin-bottom: 6px;
+}
+
+ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.2em;
+    width: 0.9em;
+    height: 0.9em;
+    border: 1.5px solid rgba(74, 53, 36, 0.5);
+    border-radius: 2px;
+}
+
+blockquote {
+    margin: 0 0 12px;
+    padding: 6px 0 6px 14px;
+    color: var(--blockquote-text-color, #6b5138);
+    background: transparent;
+    border-left: 3px solid rgba(168, 70, 30, 0.4);
+    font-style: italic;
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.85em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #4a3524));
+    background: rgba(168, 70, 30, 0.08);
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+}
+
+pre {
+    padding: 10px 12px;
+    overflow: auto;
+    color: var(--code-color, #4a3524);
+    background: rgba(168, 70, 30, 0.06);
+    border: 1px solid rgba(74, 53, 36, 0.2);
+    border-radius: 4px;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 5px 10px;
+    border: 1px solid rgba(74, 53, 36, 0.25);
+}
+
+th {
+    font-weight: 700;
+    background: rgba(168, 70, 30, 0.08);
+}
+
+hr {
+    height: 1px;
+    padding: 0;
+    margin: 16px 0;
+    background-color: rgba(74, 53, 36, 0.25);
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: var(--background-image-url, none), #241d15;
+    }
+
+    body > :not(section.note) {
+        color: #ede2cd;
+    }
+
+    .note {
+        background: #2e2619;
+        color: #ede2cd;
+        border-color: rgba(237, 226, 205, 0.3);
+    }
+
+    ul li::before {
+        border-color: rgba(237, 226, 205, 0.5);
+    }
+
+    strong {
+        color: #f5ece0;
+    }
+
+    blockquote {
+        color: #d9c9a8;
+        border-left-color: rgba(224, 130, 80, 0.6);
+    }
+
+    code {
+        color: #ede2cd;
+        background: rgba(224, 130, 80, 0.15);
+    }
+
+    pre {
+        color: #ede2cd;
+        background: rgba(224, 130, 80, 0.1);
+        border-color: rgba(237, 226, 205, 0.25);
+    }
+
+    th, td {
+        border-color: rgba(237, 226, 205, 0.25);
+    }
+
+    th {
+        background: rgba(224, 130, 80, 0.15);
+    }
+
+    hr {
+        background-color: rgba(237, 226, 205, 0.25);
+    }
+}

@@ -1,0 +1,18 @@
+id: com.thoughtasylum.kanban
+name: kanban
+displayName: Kanban Board
+
+version: "1.0"
+author: Stephen Millard
+description: "A clean blue-accented theme suited to task-board style reference decks."
+authorWebsite:
+
+base: kanban
+
+variables:
+  accent: "#4c8dff"
+  text-color: "#2a2f3a"
+  heading-color: "#2a2f3a"
+  emphasis-color: "#4c8dff"
+  strong-color: "#2a2f3a"
+  link-color: "#4c8dff"

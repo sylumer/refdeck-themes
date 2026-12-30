@@ -1,0 +1,18 @@
+id: com.thoughtasylum.corkboard
+name: corkboard
+displayName: Corkboard Index Cards
+
+version: "1.0"
+author: Stephen Millard
+description: "An index-card aesthetic with a deep red accent, evoking pinned notes on a corkboard."
+authorWebsite:
+
+base: corkboard
+
+variables:
+  accent: "#b02e2e"
+  text-color: "#1f2e44"
+  heading-color: "#b02e2e"
+  emphasis-color: "#b02e2e"
+  strong-color: "#1f2e44"
+  link-color: "#b02e2e"

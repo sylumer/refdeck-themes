@@ -1,0 +1,30 @@
+id: com.thoughtasylum.material
+name: Material
+displayName: Material
+version: "1.0"
+author: Stephen Millard
+description: "Based on Google's Material Design colors - Indigo primary accent, Roboto typeface, and standard Material corner radii."
+authorWebsite:
+base: material  # see stylesheet.css
+
+# Based on Google's Material Design guidelines - Roboto typeface, an Indigo
+# primary (M2's #3F51B5, lightened to Indigo A100 #8C9EFF for dark surfaces
+# per Material's own "raise tone, don't just invert" dark-theme rule), a
+# Teal secondary for inline code, and Material's standard 8/4dp corner radii.
+variables:
+  font-family: 'Roboto, "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif'
+  text-color: "light-dark(#1c1b1f, #e6e1e5)"
+  accent: "light-dark(#3f51b5, #8c9eff)"
+  link-color: "light-dark(#3f51b5, #8c9eff)"
+  heading-color: "light-dark(#3f51b5, #8c9eff)"
+  blockquote-text-color: "light-dark(#49454f, #cac4d0)"
+  blockquote-background: "light-dark(#e8eaf6, #1a1c2e)"
+  blockquote-accent: "light-dark(#3f51b5, #8c9eff)"
+  radius: 8
+  code-color: "light-dark(#1c1b1f, #e6e1e5)"
+  code-background: "light-dark(#eceff1, #263238)"
+  inline-code-color: "light-dark(#00796b, #4db6ac)"
+  inline-code-background: "light-dark(#e0f2f1, #1c2b2a)"
+  code-radius: 4
+  mark-color: "#1c1b1f"
+  mark-background: "light-dark(#fff59d, #fbc02d)"

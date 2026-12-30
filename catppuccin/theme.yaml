@@ -1,0 +1,30 @@
+id: com.thoughtasylum.catppuccin
+name: Catppuccin
+displayName: Catppuccin
+version: "1.0"
+author: Stephen Millard
+description: "The popular Catppuccin palette (Latte for light, Mocha for dark) with soft mauve and blue accents."
+authorWebsite:
+base: catppuccin  # see stylesheet.css
+
+# ref. https://catppuccin.com. Catppuccin ships four official flavors built
+# for exactly this pairing - Latte (light) and Mocha (dark) - so light-dark()
+# maps straight onto the project's own intended light/dark split rather than
+# an invented one: Latte's mauve/blue for light mode, Mocha's mauve/blue for
+# dark, peach for inline code either way.
+variables:
+  text-color: "light-dark(#4c4f69, #cdd6f4)"
+  accent: "light-dark(#8839ef, #cba6f7)"
+  link-color: "light-dark(#1e66f5, #89b4fa)"
+  heading-color: "light-dark(#8839ef, #cba6f7)"
+  blockquote-text-color: "light-dark(#6c6f85, #a6adc8)"
+  blockquote-background: "light-dark(#e6e9ef, #292c3c)"
+  blockquote-accent: "light-dark(#1e66f5, #89b4fa)"
+  radius: 8
+  code-color: "light-dark(#4c4f69, #cdd6f4)"
+  code-background: "light-dark(#e6e9ef, #181825)"
+  inline-code-color: "light-dark(#fe640b, #fab387)"
+  inline-code-background: "light-dark(#e6e9ef, #24273a)"
+  code-radius: 8
+  mark-color: "light-dark(#4c4f69, #1e1e2e)"
+  mark-background: "light-dark(#f2d5a0, #f9e2af)"

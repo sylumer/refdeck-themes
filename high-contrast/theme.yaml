@@ -1,0 +1,31 @@
+id: com.thoughtasylum.high-contrast
+name: HighContrast
+displayName: High Contrast
+version: "1.0"
+author: Stephen Millard
+description: "An accessibility-first theme using pure black/white text and a single high-contrast blue accent."
+authorWebsite:
+base: high-contrast  # see stylesheet.css
+
+# Accessibility-first: pure black/white text, a single high-contrast blue
+# accent (~8.6:1 on white, ~9:1 on black - both clear AAA), and no low-alpha
+# greys anywhere. Uses light-dark() so each color pairs correctly with the
+# viewer's actual light/dark mode rather than picking one compromise value -
+# WebKit (RefDeck's renderer) has supported it since Safari 17.5.
+variables:
+  text-color: "light-dark(#000000, #ffffff)"
+  accent: "light-dark(#0040c0, #66b3ff)"
+  link-color: "light-dark(#0040c0, #66b3ff)"
+  heading-color: "light-dark(#0040c0, #66b3ff)"
+  blockquote-text-color: "light-dark(#000000, #ffffff)"
+  blockquote-background: "light-dark(#f2f2f2, #1a1a1a)"
+  blockquote-accent: "light-dark(#0040c0, #66b3ff)"
+  radius: 2
+  code-color: "light-dark(#000000, #ffffff)"
+  code-background: "light-dark(#eeeeee, #1a1a1a)"
+  inline-code-color: "light-dark(#000000, #ffffff)"
+  inline-code-background: "light-dark(#e0e0e0, #262626)"
+  code-radius: 2
+  mark-color: "#000000"
+  mark-background: "#ffee00"
+  mark-radius: 0

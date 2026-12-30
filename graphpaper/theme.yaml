@@ -1,0 +1,22 @@
+id: com.thoughtasylum.graphpaper
+name: graphpaper
+displayName: Graph Paper
+version: "1.0"
+author: Stephen Millard
+description: "A graph-paper look with a deep blue text color and a warm red accent."
+authorWebsite:
+
+base: graphpaper
+
+variables:
+  accent: "#c0392b"
+  text-color: "#1b3a5c"
+  heading-color: "#c0392b"
+  emphasis-color: "#c0392b"
+  strong-color: "#1b3a5c"
+  link-color: "#c0392b"
+  code-color: "#1b3a5c"
+  code-background: "rgba(255, 255, 255, 0.75)"
+  blockquote-accent: "#c0392b"
+  blockquote-text-color: "#1b3a5c"
+  blockquote-background: "rgba(70, 130, 190, 0.08)"

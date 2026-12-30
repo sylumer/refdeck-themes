@@ -1,0 +1,205 @@
+/* RefDeck custom stylesheet: "terminal"
+   A step up from a plain green-screen terminal - a small colour palette
+   on black, monospace throughout. Each H1/H2 heading and the content
+   beneath it (wrapped by RefDeck into a <section class="note">) reads
+   as a command and its output: the heading becomes a "$ " prompt line,
+   the content beneath is indented output. Pairs with the "terminal"
+   theme. */
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 24px 28px;
+    max-width: 720px;
+    background-color: #0b0d0a;
+    background-image:
+        var(--background-image-url, none),
+        repeating-linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.025) 0,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px,
+            transparent 3px
+        );
+    color: var(--text-color, #45d668);
+    font-family: var(--font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 14px;
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+.note {
+    margin-bottom: 22px;
+}
+
+.note > :not(:first-child) {
+    padding-left: 1.4em;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, #f4d35e);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, #ffffff);
+}
+
+a {
+    color: var(--link-color, var(--accent, #4fd2ff));
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* Headings are commands: prefixed with a shell prompt. */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    color: var(--heading-color, #eaeaea);
+}
+
+.note > h1:first-child,
+.note > h2:first-child {
+    margin-top: 0;
+}
+
+.note > h1:first-child::before,
+.note > h2:first-child::before {
+    content: "$ ";
+    color: var(--accent, #45d668);
+    font-weight: 700;
+}
+
+h3::before, h4::before, h5::before, h6::before {
+    content: "# ";
+    color: var(--accent, #45d668);
+}
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 1.4em;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li::before {
+    content: "- ";
+    color: var(--accent, #45d668);
+}
+
+blockquote {
+    margin: 0 0 12px;
+    padding: 0 0 0 1em;
+    color: var(--blockquote-text-color, #7a8a7a);
+    background: transparent;
+    border-left: 2px solid rgba(122, 138, 122, 0.4);
+}
+
+blockquote::before {
+    content: "// ";
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+    display: inline;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.95em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #f4a259));
+    background: rgba(244, 162, 89, 0.1);
+    padding: 0.1em 0.3em;
+    border-radius: 2px;
+}
+
+pre {
+    padding: 12px 14px;
+    overflow: auto;
+    color: var(--code-color, #f4a259);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(69, 214, 104, 0.25);
+    border-radius: 2px;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 4px 10px;
+    border: 1px solid rgba(69, 214, 104, 0.3);
+}
+
+th {
+    font-weight: 700;
+    color: #eaeaea;
+    background: rgba(69, 214, 104, 0.08);
+}
+
+hr {
+    height: 1px;
+    padding: 0;
+    margin: 20px 0;
+    background: repeating-linear-gradient(
+        to right,
+        rgba(69, 214, 104, 0.5) 0,
+        rgba(69, 214, 104, 0.5) 6px,
+        transparent 6px,
+        transparent 10px
+    );
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    filter: saturate(0.9);
+    border: 1px solid rgba(69, 214, 104, 0.3);
+}
+
+/* A blinking cursor after the very last piece of content, as if waiting
+   for the next command. */
+.note:last-of-type > :last-child::after {
+    content: "\2588";
+    color: #45d668;
+    animation: terminal-blink 1s steps(1) infinite;
+}
+
+@keyframes terminal-blink {
+    50% {
+        opacity: 0;
+    }
+}

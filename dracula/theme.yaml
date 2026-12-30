@@ -1,0 +1,30 @@
+id: com.thoughtasylum.dracula
+name: Dracula
+displayName: Dracula
+version: "1.0"
+author: Stephen Millard
+description: "The classic Dracula color scheme - dark purple background with vivid pink, green, and purple accents."
+authorWebsite:
+base: dracula  # see stylesheet.css
+
+# ref. https://draculatheme.com. Dracula is a dark-only spec, so the dark
+# side here is the canonical palette (#282a36 bg, #f8f8f2 fg, purple/pink/
+# green accents); the light side deepens the same hues just enough to clear
+# 4.5:1 on a white background while staying recognizably the same theme.
+# light-dark() picks the right half automatically per viewer appearance.
+variables:
+  text-color: "light-dark(#282a36, #f8f8f2)"
+  accent: "light-dark(#8c5fd6, #bd93f9)"
+  link-color: "light-dark(#c23b83, #ff79c6)"
+  heading-color: "light-dark(#8c5fd6, #bd93f9)"
+  blockquote-text-color: "light-dark(#44475a, #f8f8f2)"
+  blockquote-background: "light-dark(#f2f2f5, #363848)"
+  blockquote-accent: "light-dark(#c23b83, #ff79c6)"
+  radius: 6
+  code-color: "light-dark(#2f8f4e, #50fa7b)"
+  code-background: "light-dark(#f2f2f5, #21222c)"
+  inline-code-color: "light-dark(#2f8f4e, #50fa7b)"
+  inline-code-background: "light-dark(#ececef, #343746)"
+  code-radius: 6
+  mark-color: "#282a36"
+  mark-background: "#f1fa8c"

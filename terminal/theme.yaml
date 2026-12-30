@@ -1,0 +1,19 @@
+id: com.thoughtasylum.terminal
+name: terminal
+displayName: Terminal
+
+version: "1.0"
+author: Stephen Millard
+description: "A classic green-on-black terminal look with cyan links and amber code text."
+authorWebsite:
+
+base: terminal
+
+variables:
+  accent: "#45d668"
+  text-color: "#45d668"
+  heading-color: "#eaeaea"
+  emphasis-color: "#f4d35e"
+  strong-color: "#ffffff"
+  link-color: "#4fd2ff"
+  code-color: "#f4a259"

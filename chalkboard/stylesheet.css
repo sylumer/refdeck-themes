@@ -1,0 +1,151 @@
+/* RefDeck custom stylesheet: "chalkboard"
+   Dark chalkboard look - chalky text on green-black slate, soft chalk
+   smudges, dashed rules. Pairs with the "chalkboard" theme. */
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    margin: 0;
+    padding: 20px 24px;
+    background-color: var(--page-background, #1d2a22);
+    background-image:
+        radial-gradient(ellipse at 12% 18%, rgba(255, 255, 255, 0.05) 0%, transparent 45%),
+        radial-gradient(ellipse at 85% 75%, rgba(255, 255, 255, 0.04) 0%, transparent 40%),
+        radial-gradient(ellipse at 60% 10%, rgba(255, 255, 255, 0.03) 0%, transparent 35%);
+    color: var(--text-color, #eae7dc);
+    font-family: var(--font-family, "Chalkboard SE", "Comic Sans MS", cursive);
+    font-size: 16px;
+    line-height: 1.55;
+    word-wrap: break-word;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #a9d6a0));
+    text-decoration: underline;
+    text-decoration-style: dotted;
+}
+
+a:hover {
+    text-decoration-style: solid;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 24px;
+    margin-bottom: 14px;
+    line-height: 1.25;
+    color: var(--heading-color, var(--accent, #f4e9c1));
+    text-shadow: 0 0 6px rgba(244, 233, 193, 0.15);
+}
+
+h1 {
+    font-size: 2em;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed var(--blockquote-accent, rgba(234, 231, 220, 0.35));
+    color: var(--heading1-color, var(--heading-color, var(--accent, #f4e9c1)));
+}
+
+h2 { font-size: 1.5em; color: var(--heading2-color, var(--heading-color, var(--accent, #f4e9c1))); }
+h3 { font-size: 1.25em; color: var(--heading3-color, var(--heading-color, var(--accent, #f4e9c1))); }
+h4 { font-size: 1em; color: var(--heading4-color, var(--heading-color, var(--accent, #f4e9c1))); }
+h5 { font-size: 0.9em; color: var(--heading5-color, var(--heading-color, var(--accent, #f4e9c1))); }
+h6 { font-size: 0.85em; color: var(--heading6-color, var(--heading-color, var(--accent, #f4e9c1))); }
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+ul, ol {
+    padding-left: 2em;
+}
+
+blockquote {
+    padding: 8px 1em;
+    color: var(--blockquote-text-color, #cfd8cc);
+    background: var(--blockquote-background, rgba(255, 255, 255, 0.04));
+    border-left: 3px dashed var(--blockquote-accent, var(--accent, #a9d6a0));
+    border-radius: var(--blockquote-radius, var(--radius, 4px));
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.85em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #eae7dc));
+    background: var(--inline-code-background, var(--code-background, rgba(255, 255, 255, 0.08)));
+    padding: 0.2em 0.4em;
+    border-radius: var(--code-radius, var(--radius, 4px));
+}
+
+pre {
+    padding: 16px;
+    overflow: auto;
+    color: var(--code-color, #eae7dc);
+    background: var(--code-background, rgba(0, 0, 0, 0.25));
+    border: 1px dashed rgba(234, 231, 220, 0.25);
+    border-radius: var(--code-radius, var(--radius, 4px));
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 6px 13px;
+    border: 1px dashed rgba(234, 231, 220, 0.3);
+}
+
+th {
+    font-weight: 700;
+}
+
+tr:nth-child(2n) {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+hr {
+    height: 0;
+    padding: 0;
+    margin: 24px 0;
+    border: 0;
+    border-top: 2px dashed rgba(234, 231, 220, 0.3);
+}
+
+img {
+    max-width: 100%;
+    border-radius: 4px;
+    opacity: 0.92;
+}

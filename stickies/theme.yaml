@@ -1,0 +1,18 @@
+id: com.thoughtasylum.stickies
+name: stickies
+displayName: Stickies
+
+version: "1.0"
+author: Stephen Millard
+description: "A warm sticky-note palette with a brown accent."
+authorWebsite:
+
+base: stickies
+
+variables:
+  accent: "#8a4b00"
+  text-color: "#3a331a"
+  heading-color: "#3a331a"
+  emphasis-color: "#8a4b00"
+  strong-color: "#3a331a"
+  link-color: "#8a4b00"

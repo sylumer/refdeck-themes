@@ -1,0 +1,245 @@
+/* RefDeck custom stylesheet: "kanban"
+   A project board - each H1/H2 heading and the content beneath it
+   (wrapped by RefDeck into a <section class="note">) becomes its own
+   column, with list items styled as small task cards. Pairs with the
+   "kanban" theme. */
+
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 24px;
+    background: var(--background-image-url, none), #e4e8ee;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    overflow-x: auto;
+    color: var(--text-color, #2a2f3a);
+    font-family: var(--font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif);
+    font-size: 14px;
+    line-height: 1.45;
+    word-wrap: break-word;
+}
+
+body > :not(section.note) {
+    flex-basis: 100%;
+    color: #2a2f3a;
+}
+
+.note {
+    box-sizing: border-box;
+    flex: 0 0 250px;
+    width: 250px;
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    padding: 4px 12px 14px;
+    border-top: 4px solid #4c8dff;
+}
+
+.note:nth-of-type(4n+1) { border-top-color: #4c8dff; }
+.note:nth-of-type(4n+2) { border-top-color: #35b06b; }
+.note:nth-of-type(4n+3) { border-top-color: #9b59d0; }
+.note:nth-of-type(4n+4) { border-top-color: #e08a3c; }
+
+.note > :first-child {
+    margin-top: 0;
+}
+
+.note > :last-child {
+    margin-bottom: 0;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #4c8dff));
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 14px;
+    margin-bottom: 10px;
+    line-height: 1.25;
+    color: var(--heading-color, #2a2f3a);
+}
+
+.note > h1:first-child,
+.note > h2:first-child {
+    margin-top: 0;
+    padding: 12px 0 10px;
+    font-size: 1.05em;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+h3 { font-size: 1em; }
+h4 { font-size: 0.95em; }
+h5 { font-size: 0.9em; }
+h6 { font-size: 0.85em; }
+
+p, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+ul, ol {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Task cards - each list item reads as a small card within the column. */
+li {
+    background: #f6f8fb;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    padding: 8px 10px;
+    margin-bottom: 8px;
+}
+
+li:last-child {
+    margin-bottom: 0;
+}
+
+blockquote {
+    padding: 6px 10px;
+    color: var(--blockquote-text-color, #55606f);
+    background: #f6f8fb;
+    border-left: 3px solid var(--blockquote-accent, var(--accent, #4c8dff));
+    border-radius: 4px;
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.85em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #2a2f3a));
+    background: #eef1f6;
+    padding: 0.15em 0.35em;
+    border-radius: 3px;
+}
+
+pre {
+    padding: 10px 12px;
+    overflow: auto;
+    color: var(--code-color, #2a2f3a);
+    background: #f6f8fb;
+    border-radius: 4px;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 4px 8px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+th {
+    font-weight: 700;
+    background: #f6f8fb;
+}
+
+hr {
+    height: 1px;
+    padding: 0;
+    margin: 12px 0;
+    background-color: rgba(0, 0, 0, 0.12);
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: var(--background-image-url, none), #1b1f27;
+    }
+
+    body > :not(section.note) {
+        color: #e4e8ee;
+    }
+
+    .note {
+        background: #262b35;
+        color: #e4e8ee;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+
+    li {
+        background: #2f3542;
+        box-shadow: none;
+    }
+
+    strong {
+        color: #f2f4f8;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: #e4e8ee;
+    }
+
+    blockquote {
+        background: #2f3542;
+        color: #cbd2de;
+    }
+
+    code {
+        color: #e4e8ee;
+        background: #2f3542;
+    }
+
+    pre {
+        color: #e4e8ee;
+        background: #2f3542;
+    }
+
+    th, td {
+        border-color: rgba(255, 255, 255, 0.12);
+    }
+
+    th {
+        background: #2f3542;
+    }
+}

@@ -1,0 +1,30 @@
+id: com.thoughtasylum.tokyo-night
+name: TokyoNight
+displayName: Tokyo Night
+version: "1.0"
+author: Stephen Millard
+description: "The Tokyo Night color scheme - indigo background with blue, magenta, and green accents, with a matching light 'Day' variant."
+authorWebsite:
+base: tokyo-night  # see stylesheet.css
+
+# ref. https://github.com/tokyo-night/tokyo-night-vscode-theme. Tokyo Night
+# ships its own light variant ("Tokyo Night Day") alongside the familiar
+# dark one, so light-dark() maps directly onto the project's existing pair
+# rather than an invented compromise: Day's slate blue/blues for light mode,
+# Night's indigo bg with blue/magenta/green accents for dark.
+variables:
+  text-color: "light-dark(#343b58, #c0caf5)"
+  accent: "light-dark(#34548a, #7aa2f7)"
+  link-color: "light-dark(#0f4b6e, #7dcfff)"
+  heading-color: "light-dark(#5a4a78, #bb9af7)"
+  blockquote-text-color: "light-dark(#4c505e, #a9b1d6)"
+  blockquote-background: "light-dark(#d5d6db, #1f2335)"
+  blockquote-accent: "light-dark(#34548a, #7aa2f7)"
+  radius: 6
+  code-color: "light-dark(#343b58, #c0caf5)"
+  code-background: "light-dark(#d5d6db, #16161e)"
+  inline-code-color: "light-dark(#385f0d, #9ece6a)"
+  inline-code-background: "light-dark(#dadce3, #1f2335)"
+  code-radius: 6
+  mark-color: "light-dark(#343b58, #1a1b26)"
+  mark-background: "light-dark(#f0c674, #e0af68)"

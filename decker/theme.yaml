@@ -1,0 +1,27 @@
+id: com.thoughtasylum.decker
+name: Decker
+displayName: Decker
+version: "1.0"
+author: Stephen Millard
+description: "A clean, modern look with its own palette and typography."
+authorWebsite:
+base: decker  # see stylesheet.css
+
+variables:
+  font-family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'
+  monospace-font-family: '"SF Mono", ui-monospace, Menlo, Consolas, monospace'
+  text-color: "light-dark(#24211c, #edeef2)"
+  accent: "light-dark(#3f66ad, #7fa4e8)"
+  link-color: "light-dark(#1d2f59, #9db8ec)"
+  heading-color: "light-dark(#1d2f59, #7fa4e8)"
+  blockquote-text-color: "light-dark(#5a564c, #a8b0c0)"
+  blockquote-background: "light-dark(#f1ece0, #1b1e25)"
+  blockquote-accent: "light-dark(#3f66ad, #7fa4e8)"
+  radius: 10
+  code-color: "light-dark(#24211c, #edeef2)"
+  code-background: "light-dark(#efe9da, #262b36)"
+  inline-code-color: "light-dark(#24211c, #edeef2)"
+  inline-code-background: "light-dark(#efe9da, #262b36)"
+  code-radius: 8
+  mark-color: "light-dark(#7a5b12, #e8c168)"
+  mark-background: "light-dark(#f7e8c9, #3a2f14)"

@@ -1,0 +1,16 @@
+id: com.thoughtasylum.handbook
+name: handbook
+displayName: Handbook
+version: "1.0"
+author: Stephen Millard
+description: "A clean, documentation-style theme with a blue accent and bold red headings."
+authorWebsite:
+
+base: github
+
+variables:
+  accent: "light-dark(#0066CC, #4DA3FF)"
+  radius: "8px"
+  heading-color: "light-dark(#C0392B, #E57368)"
+  code-background: "#000000"
+  code-color: "#F2F2F2"

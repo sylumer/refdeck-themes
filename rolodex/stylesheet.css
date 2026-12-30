@@ -1,0 +1,236 @@
+/* RefDeck custom stylesheet: "rolodex"
+   A card index - each H1/H2 heading and the content beneath it (wrapped
+   by RefDeck into a <section class="note">) becomes its own small,
+   fixed-width card in a tight grid, like a business card / rolodex
+   entry. Pairs with the "rolodex" theme. */
+
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 24px;
+    background: var(--background-image-url, none), #d8dce2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 14px;
+    color: var(--text-color, #232730);
+    font-family: var(--font-family, "Iowan Old Style", Georgia, "Times New Roman", serif);
+    font-size: 13px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+body > :not(section.note) {
+    flex-basis: 100%;
+    color: #232730;
+}
+
+.note {
+    box-sizing: border-box;
+    flex: 0 0 220px;
+    width: 220px;
+    height: 140px;
+    overflow: hidden;
+    padding: 14px 16px;
+    background: #fdfdfb;
+    border-radius: 3px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+    border-top: 3px solid var(--accent, #6b5a3f);
+}
+
+.note > :first-child {
+    margin-top: 0;
+}
+
+.note > :last-child {
+    margin-bottom: 0;
+}
+
+em {
+    font-style: italic;
+    color: var(--emphasis-color, inherit);
+}
+
+strong {
+    font-weight: 700;
+    color: var(--strong-color, inherit);
+}
+
+a {
+    color: var(--link-color, var(--accent, #6b5a3f));
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    margin-top: 8px;
+    margin-bottom: 4px;
+    line-height: 1.2;
+    color: var(--heading-color, var(--accent, #6b5a3f));
+}
+
+.note > h1:first-child,
+.note > h2:first-child {
+    margin-top: 0;
+    padding-bottom: 6px;
+    font-size: 1.05em;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(35, 39, 48, 0.15);
+}
+
+h3 { font-size: 0.95em; }
+h4 { font-size: 0.9em; }
+h5 { font-size: 0.85em; }
+h6 { font-size: 0.82em; }
+
+p, ul, ol, dl, table, pre, blockquote {
+    margin-top: 0;
+    margin-bottom: 6px;
+    font-size: 0.92em;
+}
+
+ul, ol {
+    padding-left: 1.2em;
+}
+
+blockquote {
+    margin: 0 0 6px;
+    padding: 2px 0 2px 8px;
+    color: var(--blockquote-text-color, #55606f);
+    background: transparent;
+    border-left: 2px solid rgba(107, 90, 63, 0.4);
+    font-style: italic;
+}
+
+blockquote > :first-child {
+    margin-top: 0;
+}
+
+blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--monospace-font-family, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+    font-size: 0.8em;
+}
+
+code {
+    color: var(--inline-code-color, var(--code-color, #232730));
+    background: rgba(107, 90, 63, 0.1);
+    padding: 0.1em 0.3em;
+    border-radius: 2px;
+}
+
+pre {
+    padding: 6px 8px;
+    overflow: auto;
+    color: var(--code-color, #232730);
+    background: rgba(107, 90, 63, 0.08);
+    border-radius: 3px;
+}
+
+pre code {
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    display: block;
+    overflow: auto;
+}
+
+th, td {
+    padding: 2px 6px;
+    border: 1px solid rgba(35, 39, 48, 0.15);
+}
+
+th {
+    font-weight: 700;
+    background: rgba(107, 90, 63, 0.08);
+}
+
+hr {
+    height: 1px;
+    padding: 0;
+    margin: 8px 0;
+    background-color: rgba(35, 39, 48, 0.15);
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: var(--background-image-url, none), #14161a;
+    }
+
+    body > :not(section.note) {
+        color: #dfe2e8;
+    }
+
+    .note {
+        background: #202329;
+        color: #dfe2e8;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    em {
+        color: #d9b98a;
+    }
+
+    strong {
+        color: #f2f4f7;
+    }
+
+    a {
+        color: #d9b98a;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: #d9b98a;
+    }
+
+    blockquote {
+        color: #c3cad6;
+        border-left-color: rgba(180, 160, 120, 0.6);
+    }
+
+    code {
+        color: #dfe2e8;
+        background: rgba(180, 160, 120, 0.18);
+    }
+
+    pre {
+        color: #dfe2e8;
+        background: rgba(180, 160, 120, 0.12);
+    }
+
+    th, td {
+        border-color: rgba(255, 255, 255, 0.12);
+    }
+
+    th {
+        background: rgba(255, 255, 255, 0.06);
+    }
+
+    hr {
+        background-color: rgba(255, 255, 255, 0.12);
+    }
+}
