@@ -4,7 +4,7 @@ displayName: Minimal
 version: "1.0"
 author: Stephen Millard
 description: "A near-grayscale, print-friendly theme with a serif body face and flat corners."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: minimal  # see stylesheet.css
 
 # A print-friendly, near-grayscale theme: no saturated color anywhere (so it

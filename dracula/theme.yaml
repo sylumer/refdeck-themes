@@ -4,7 +4,7 @@ displayName: Dracula
 version: "1.0"
 author: Stephen Millard
 description: "The classic Dracula color scheme - dark purple background with vivid pink, green, and purple accents."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: dracula  # see stylesheet.css
 
 # ref. https://draculatheme.com. Dracula is a dark-only spec, so the dark

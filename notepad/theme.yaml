@@ -4,7 +4,7 @@ displayName: Lined Notepad
 version: "1.0"
 author: Stephen Millard
 description: "A lined-notepad look with deep blue body text and a red accent for headings and links."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: notepad
 

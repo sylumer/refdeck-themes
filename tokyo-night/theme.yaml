@@ -4,7 +4,7 @@ displayName: Tokyo Night
 version: "1.0"
 author: Stephen Millard
 description: "The Tokyo Night color scheme - indigo background with blue, magenta, and green accents, with a matching light 'Day' variant."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: tokyo-night  # see stylesheet.css
 
 # ref. https://github.com/tokyo-night/tokyo-night-vscode-theme. Tokyo Night

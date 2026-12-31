@@ -4,7 +4,7 @@ displayName: High Contrast
 version: "1.0"
 author: Stephen Millard
 description: "An accessibility-first theme using pure black/white text and a single high-contrast blue accent."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: high-contrast  # see stylesheet.css
 
 # Accessibility-first: pure black/white text, a single high-contrast blue

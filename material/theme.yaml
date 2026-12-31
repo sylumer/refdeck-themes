@@ -4,7 +4,7 @@ displayName: Material
 version: "1.0"
 author: Stephen Millard
 description: "Based on Google's Material Design colors - Indigo primary accent, Roboto typeface, and standard Material corner radii."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: material  # see stylesheet.css
 
 # Based on Google's Material Design guidelines - Roboto typeface, an Indigo

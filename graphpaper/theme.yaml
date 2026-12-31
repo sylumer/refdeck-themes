@@ -4,7 +4,7 @@ displayName: Graph Paper
 version: "1.0"
 author: Stephen Millard
 description: "A graph-paper look with a deep blue text color and a warm red accent."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: graphpaper
 

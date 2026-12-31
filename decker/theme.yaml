@@ -4,7 +4,7 @@ displayName: Decker
 version: "1.0"
 author: Stephen Millard
 description: "A clean, modern look with its own palette and typography."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: decker  # see stylesheet.css
 
 variables:

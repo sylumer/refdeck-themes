@@ -4,7 +4,7 @@ displayName: Handbook
 version: "1.0"
 author: Stephen Millard
 description: "A clean, documentation-style theme with a blue accent and bold red headings."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: github
 

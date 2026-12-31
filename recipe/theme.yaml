@@ -5,7 +5,7 @@ displayName: Recipe Box
 version: "1.0"
 author: Stephen Millard
 description: "A warm, recipe-card inspired palette with a burnt-orange accent."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: recipe
 

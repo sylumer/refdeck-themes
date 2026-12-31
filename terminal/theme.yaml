@@ -5,7 +5,7 @@ displayName: Terminal
 version: "1.0"
 author: Stephen Millard
 description: "A classic green-on-black terminal look with cyan links and amber code text."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: terminal
 

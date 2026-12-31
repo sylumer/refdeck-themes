@@ -4,7 +4,7 @@ displayName: Catppuccin
 version: "1.0"
 author: Stephen Millard
 description: "The popular Catppuccin palette (Latte for light, Mocha for dark) with soft mauve and blue accents."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: catppuccin  # see stylesheet.css
 
 # ref. https://catppuccin.com. Catppuccin ships four official flavors built

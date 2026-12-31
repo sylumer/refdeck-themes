@@ -4,7 +4,7 @@ displayName: Monokai
 version: "1.0"
 author: Stephen Millard
 description: "The classic Monokai color scheme - dark background with hot pink, green, and orange accents."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: monokai  # see stylesheet.css
 
 # ref. https://monokai.pro. Classic Monokai is dark-only (#272822 bg,

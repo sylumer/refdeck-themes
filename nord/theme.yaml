@@ -4,7 +4,7 @@ displayName: Nord
 version: "1.0"
 author: Stephen Millard
 description: "The Nord color palette - frosty blue accents over Polar Night/Snow Storm neutrals."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 base: nord  # see stylesheet.css
 
 # ref. https://www.nordtheme.com. Nord already ships both a dark "Polar

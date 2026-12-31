@@ -4,7 +4,7 @@ displayName: Chalkboard Memo
 version: "1.0"
 author: Stephen Millard
 description: "A dark chalkboard look with chalky cream text and soft green highlights, like handwritten classroom notes."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: chalkboard
 

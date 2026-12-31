@@ -5,7 +5,7 @@ displayName: Corkboard Index Cards
 version: "1.0"
 author: Stephen Millard
 description: "An index-card aesthetic with a deep red accent, evoking pinned notes on a corkboard."
-authorWebsite:
+authorWebsite: https://refdeck.thoughtasylum.com
 
 base: corkboard
 
